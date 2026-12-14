@@ -37,7 +37,6 @@ const App = () => {
             </ProtectedRoute>
           ),
         },
-
         {
           path: "/order",
           element: (
