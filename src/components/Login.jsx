@@ -23,14 +23,14 @@ const Login = () => {
         },
         { withCredentials: true },
       );
-      
-      navigate("/");
+
+      navigate("/cart");
     } catch (error) {
       setLoading(false);
       setApiError(
         error.response?.data?.message ||
-          error.message ||
-          "Something went wrong",
+        error.message ||
+        "Something went wrong",
       );
     } finally {
       setLoading(false);
